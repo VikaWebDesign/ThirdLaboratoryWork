@@ -1,0 +1,68 @@
+.first {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+    position: absolute; /* чтобы накладывались друг на друга */
+    top: 100px;
+    left: 100px;
+  }
+  
+  /* Тень — тёмно-красный */
+  .shadow {
+    color: darkred;
+    top: 104px;  /* чуть вниз */
+    left: 104px; /* и вправо */
+  }
+  
+  /* Основной текст — красный */
+  .main {
+    color: red;
+    top: 100px;
+    left: 100px;
+  }
+  
+  /* Блик — серебристый */
+  .light {
+    color: silver;
+    top: 96px;  /* чуть вверх */
+    left: 96px; /* и влево */
+  }
+ 
+ 
+  body {
+    font-family: "Times New Roman", serif; /* название шрифта */
+    font-size: 18px;                       /* размер шрифта */
+    line-height: 1.5;                      /* межстрочный интервал */
+  }
+  
+  p {
+    text-indent: 30px; /* красная строка */
+  }
+  
+  /* Эпиграф */
+  .epigraph {
+    color: green;   /* зелёный цвет */
+    text-indent: 0; /* нет красной строки */
+  }
+  
+  /* Фильтры (работают в старом Internet Explorer) */
+  .normal {
+    filter: none;
+  }
+  .flipped {
+    transform: scaleY(-1);     /* переворот */
+  }
+  .inverted {
+    filter: invert(100%);    /* инверсия цветов */
+  }
+  
+  /* Эффекты текста (старый IE) */
+  .glow {
+    text-shadow: 0 0 5px yellow, 0 0 10px orange;
+  }
+  .shadow {
+    text-shadow: 3px 3px 5px gray;
+  }
+  .otstup{
+    padding-top: 300px;
+  }

@@ -1,0 +1,46 @@
+.perv {
+	color: red;
+}
+h1{
+    color:green;
+}
+h2{
+    color:blue;
+}
+h3{
+    color:red;
+}
+.parag{
+    color:orange;
+}
+.yach {
+	width: 300px;
+	height: 100px;
+}
+.eika {
+	width: 400px;
+	height: 300px;
+}
+.pravo {
+	text-align: right;
+}
+.seredina {
+	text-align: center;
+}
+th {
+	text-align: left;
+}
+
+.hello {
+	width: 400px;
+}
+.dlinn{
+	text-align: justify;
+	width: 300px;
+}
+.vo {
+	text-align: right;
+}
+.dina {
+	text-align: center;
+}
